@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.clientlogos",
+  "columns": [
+    {
+      "id": "client",
+      "label": "Client",
+      "field": "client",
+      "width": 52
+    }
+  ],
+  "panels": [
+    {
+      "id": "clientlogos-about",
+      "title": "Client Logos",
+      "placement": "settings"
+    }
+  ]
+}
